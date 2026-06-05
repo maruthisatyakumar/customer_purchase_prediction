@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #312e81);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: rgba(59,130,246,0.25);
+    border-radius: 50%;
+    top: -150px;
+    left: -150px;
+    filter: blur(80px);
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(139,92,246,0.25);
+    border-radius: 50%;
+    bottom: -120px;
+    right: -120px;
+    filter: blur(80px);
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.container {
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    border-radius: 20px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #f8fafc;
+    text-align: center;
+    width: 100%;
+}
+
+h2, h3 {
+    color: #cbd5e1;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 14px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #cbd5e1;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 22px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(59,130,246,0.6);
+}
+
+a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #7dd3fc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #38bdf8;
+}
+
+.login-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: linear-gradient(90deg, #06b6d4, #3b82f6);
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(6,182,212,0.6);
+    color: white;
+}

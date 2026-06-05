@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Customer Purchase Prediction</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="Age" placeholder="Age" required>
+<input type="number" name="Income" placeholder="Income" required>
+<input type="number" name="Pages_Visited" placeholder="Pages Visited" required>
+<input type="number" name="Time_Spent_Minutes" placeholder="Time Spent" required>
+<input type="number" name="Cart_Activity" placeholder="Cart Activity (1/0)" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<a href="/login">Login</a>
+
+</div>
+
+</body>
+</html>

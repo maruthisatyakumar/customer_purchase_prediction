@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Admin Dashboard</h1>
+
+<h2>Total Predictions: {{ total_predictions }}</h2>
+
+<h2>High Potential Customers: {{ high_customers }}</h2>
+
+<h2>Low Potential Customers: {{ low_customers }}</h2>
+
+<a href="/">Home</a>
+<a href="/logout" class="login-btn">
+    Logout
+</a>
+
+</div>
+
+</body>
+</html>
